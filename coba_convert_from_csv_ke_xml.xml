@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <row>
+    <nama>Andi</nama>
+    <umur>20</umur>
+    <kota>Bandung</kota>
+    <nilai>85</nilai>
+  </row>
+  <row>
+    <nama>Budi</nama>
+    <umur>22</umur>
+    <kota>Jakarta</kota>
+    <nilai>90</nilai>
+  </row>
+  <row>
+    <nama>Citra</nama>
+    <umur>21</umur>
+    <kota>Surabaya</kota>
+    <nilai>78</nilai>
+  </row>
+  <row>
+    <nama>Dewi</nama>
+    <umur>23</umur>
+    <kota>Bandung</kota>
+    <nilai>95</nilai>
+  </row>
+  <row>
+    <nama>Eko</nama>
+    <umur>20</umur>
+    <kota>Medan</kota>
+    <nilai>88</nilai>
+  </row>
+</data>

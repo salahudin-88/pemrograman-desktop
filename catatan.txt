@@ -1,0 +1,6 @@
+Pemrograman Platform Desktop
+Modul 3: Menangani Format File Berbeda
+
+Aplikasi ini mendukung CSV, JSON, XML, dan Text.
+Setiap format memiliki struktur yang berbeda.
+Coba load, lihat statistics, lalu convert antar format.

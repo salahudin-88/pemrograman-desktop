@@ -1,0 +1,10 @@
+{
+  "kelas": "Pemrograman Desktop",
+  "tahun": 2024,
+  "mahasiswa": [
+    {"nama": "Andi", "umur": 20, "kota": "Bandung"},
+    {"nama": "Budi", "umur": 22, "kota": "Jakarta"},
+    {"nama": "Citra", "umur": 21, "kota": "Surabaya"}
+  ],
+  "aktif": true
+}
